@@ -1,0 +1,614 @@
+{
+  "test_results": [
+    {
+      "name": "r6rs_priv_test.r6rs vectors",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs bytevectors",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs vectors/bytevectors: errors",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs mid: control and bindings",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs mid: lambda and lexical scope",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs mid: let forms",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs case: datum matching",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs case: => clause",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs cond: => clause",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs let: named let",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs letrec*: sequential init",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs case-lambda: arity dispatch",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs do: accumulation",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs do: default step and commands",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs do: no bindings",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs guard: basic handling",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs guard: => clause",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs guard: no exception",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs guard: re-raise",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs quasiquote: basics and unquote",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs quasiquote: unquote-splicing and nesting",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: division and rationals",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: comparisons and inexact",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: predicates and exactness",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: sign and parity predicates",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: finite/infinite/nan",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: complex numbers",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: complex exactness propagation",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: complex literals",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: elementary functions",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: conversions and fractions",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: reader prefixes and exponent",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: gcd",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: lcm",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: min/max",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: rounding",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: exact-integer-sqrt",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: rationalize",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: predicate errors",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: radix errors",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs numeric: quotient errors",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.stdlib: list helpers",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.stdlib: extended helpers",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs extra: pairs, apply, and predicates",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs extra: mutation and short-circuit",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs extra: string escapes",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs exceptions: raise-continuable resumes",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs exceptions: nested handlers",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs exceptions: raise non-continuable",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs exceptions: uncaught raise",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs values: call-with-values",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs values: let-values vs let*-values",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs values: define-values",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs make-parameter: converter",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs make-parameter: converter on set",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs identifier-syntax: reference and set!",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs hard: letrec and recursion",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs hard: and/or short-circuit",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs hard: cond and apply",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs hard: eval_program_all",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs large: tak",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs large: sieve",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs hard: errors",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs call/cc: simple escape",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs call/cc: nonlocal exit",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs call/cc: stored continuation",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs call/cc: procedure?",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs tco: tail recursion",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs dynamic-wind: basic ordering",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs dynamic-wind: continuation re-entry",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs parameterize: dynamic parameters",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: define-syntax basics",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: syntax-rules literals",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: let-syntax",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: letrec-syntax",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: ellipsis in templates",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: ellipsis with list patterns",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: nested ellipsis list",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: nested ellipsis list empty",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: nested ellipsis vector template",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: nested ellipsis vector pattern",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs macro: vector patterns and templates",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs syntax-case: basic pattern",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs syntax-case: fender clauses",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs syntax: helpers",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs syntax: predicates and identifier equality",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: constructor and accessors",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: mutator",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: predicate false",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: inheritance",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: protocol",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: descriptors and flags",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: procedural accessors and mutators",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: uid and generative",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: procedural descriptors",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: procedural protocol with parent",
+      "branch": "priv",
+      "status": "failure",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs records: procedural nongenerative uid",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs libraries: define and import",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs libraries: exported bindings",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "r6rs_priv_test.r6rs libraries: library imports",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    }
+  ],
+  "error_code": null,
+  "error_details": null,
+  "log": [],
+  "solution_branch": "submission",
+  "test_branches": [
+    "priv"
+  ],
+  "test_branch_errors": {},
+  "executable_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "warnings": []
+}

@@ -1,0 +1,1190 @@
+{
+  "test_results": [
+    {
+      "name": "jq_priv_test.invalid/parse/unexpected-pipe",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/double-dots-bracket",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/invalid-escape",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/missing-colon-in-object",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/invalid-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/split-non-string-arg",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/join-non-string-arg",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/has-non-string-arg",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/reduce-without-as",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/reduce-non-variable",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/def-no-name",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/def-numeric-param",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/empty-comma-index",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/empty-negative-index",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/parse/invalid-slice",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/add-string-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/multiply-boolean",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/subtract-strings",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/key-not-found",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/index-non-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/index-string",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/index-out-of-bounds",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/field-on-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/field-on-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/division-by-zero",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/modulo-by-zero",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/length-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/length-boolean",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/sort-non-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/sort-object",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/keys-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/keys-string",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/split-non-string",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/join-non-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/reverse-non-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/unique-non-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/invalid-regex",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/test-non-string",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/sqrt-negative",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/floor-non-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/getpath-invalid",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/setpath-invalid",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/iterate-number",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/iterate-boolean",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/first-empty",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.invalid/eval/last-empty",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/array/construct-empty",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/array/collect-iterate",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/pipe",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/pipe-chain",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/comma",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/comma-multiple",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/add",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/subtract",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/multiply",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/divide",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/modulo",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/string-add",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/array-add",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/object-add",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/equal",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/not-equal",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/less-than",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/less-equal",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/greater-than",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/greater-equal",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/and",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/or",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/not",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/ops/alternative",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/length-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/length-string",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/length-object",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/length-null",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/keys",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/keys-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/values",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/type",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/empty",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/map",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/map-complex",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/select",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/select-type",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/sort",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/sort-strings",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/sort_by",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/reverse",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/unique",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/unique_by",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/flatten",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/flatten-depth",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/group_by",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/add",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/add-arrays",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/add-strings",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/min",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/max",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/min_by",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/max_by",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/floor",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/ceil",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/round",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/sqrt",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/builtins/abs",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/split",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/join",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/startswith",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/endswith",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/ascii_upcase",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/ascii_downcase",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/ltrimstr",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/rtrimstr",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/contains",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/inside",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/explode",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/string/implode",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/construct",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/construct-computed-key",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/has",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/in",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/to_entries",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/from_entries",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/with_entries",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/contains",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/object/map_values",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/control/if-then-else",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/control/if-elif",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/control/try-catch",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/control/try-optional",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/vars/as-binding",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/vars/as-multiple",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/vars/reduce",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/vars/reduce-array",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/vars/foreach",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/recursive-descent",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/recurse",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/walk",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/path",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/paths",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/leaf_paths",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/getpath",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/setpath",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/advanced/delpaths",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/update/pipe-assign",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/update/assign",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/update/add-assign",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/update/sub-assign",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/update/mul-assign",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/update/alt-assign",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/format/base64",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/format/base64d",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/format/uri",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/format/json",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/format/text",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/functions/simple",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/functions/with-args",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/functions/multiple-args",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/functions/recursive",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/functions/filter-arg",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/interpolation/basic",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/interpolation/multiple",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/interpolation/nested",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/test",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/test-case-insensitive",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/match",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/capture",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/sub",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/gsub",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/scan",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/regex/splits",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/range",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/range-from-to",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/range-step",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/first",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/first-gen",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/last",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/last-gen",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/nth",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/limit",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/until",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/while",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/iteration/repeat",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/predicates/any",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/predicates/all",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/predicates/any-gen",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/predicates/all-gen",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/tojson",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/fromjson",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/indices",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/index",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/rindex",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/transpose",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/combinations",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/ascii",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/null-propagation",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    },
+    {
+      "name": "jq_priv_test.valid/misc/multiple-outputs",
+      "branch": "priv",
+      "status": "passed",
+      "extra": {}
+    }
+  ],
+  "error_code": null,
+  "error_details": null,
+  "log": [],
+  "solution_branch": "submission",
+  "test_branches": [
+    "priv"
+  ],
+  "test_branch_errors": {},
+  "executable_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "warnings": []
+}
